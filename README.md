@@ -1,3 +1,5 @@
+
+
 # github-scraper
 Simple python package designed for easy downloading of source code from Github Users.
 
@@ -8,7 +10,7 @@ Terms:
     python3 -m pip install github_scraper
 
 ## Usage
-Import and set up the config with username and API token
+Import and set up the config with a user agent and API token
 
     >>> import github_scraper as gs
     >>> config = gs.Config('MY_USERNAME', 'MY_API_KEY')
